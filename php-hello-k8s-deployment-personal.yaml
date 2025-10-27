@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: php-hello-k8s
+  labels:
+    app: php-hello-k8s
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: php-hello-k8s
+  template:
+    metadata:
+      labels:
+        app: php-hello-k8s
+    spec:
+      containers:
+        - name: php-hello-k8s
+          image: crpi-rt31yr8kk5w16sh0.cn-hangzhou.personal.cr.aliyuncs.com/dreamwake/php-hello-k8s:v2025.10.28.000800
+          ports:
+            - containerPort: 8787
