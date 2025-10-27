@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
         - name: php-hello-k8s
-          image: crpi-rt31yr8kk5w16sh0.cn-hangzhou.personal.cr.aliyuncs.com/dreamwake/php-hello-k8s:v2025.10.28.000800
+          image: crpi-rt31yr8kk5w16sh0.cn-hangzhou.personal.cr.aliyuncs.com/dreamwake/php-hello-k8s:v2025.10.28.020413
           ports:
             - containerPort: 8787
